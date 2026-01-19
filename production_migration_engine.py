@@ -3,6 +3,7 @@ import json
 import re
 import time
 import zipfile
+import shutil
 from datetime import datetime
 from playwright.sync_api import sync_playwright, TimeoutError as PlaywrightTimeout
 from dotenv import load_dotenv
@@ -455,7 +456,45 @@ def download_file_with_metadata(page_obj, filename, file_path, folder_path):
             
             download = download_info.value
             download.save_as(file_path)
-            print(f"      ✓ Downloaded: {filename}")
+            
+            # AUTO-EXTRACTION LOGIC: VMR often wraps single files in ZIPs
+            if zipfile.is_zipfile(file_path):
+                print(f"      [Info] ZIP wrapping detected, extracting...")
+                temp_extract_dir = os.path.join(OUTPUT_DIR, "temp_extract_" + str(int(time.time())))
+                os.makedirs(temp_extract_dir, exist_ok=True)
+                
+                try:
+                    with zipfile.ZipFile(file_path, 'r') as zip_ref:
+                        zip_ref.extractall(temp_extract_dir)
+                    
+                    # Find the most likely correct file in the extracted contents
+                    # Look for exact match first, then same extension, then just any file
+                    extracted_files = []
+                    for root, dirs, files in os.walk(temp_extract_dir):
+                        for f in files:
+                            extracted_files.append(os.path.join(root, f))
+                    
+                    if extracted_files:
+                        # Find best match
+                        best_match = extracted_files[0]
+                        for f in extracted_files:
+                            if os.path.basename(f) == filename:
+                                best_match = f
+                                break
+                        
+                        # Replace the ZIP with the actual file
+                        os.remove(file_path)
+                        shutil.move(best_match, file_path)
+                        print(f"      ✓ Extracted and saved: {filename}")
+                    else:
+                        print(f"      ✗ ZIP was empty!?")
+                        
+                finally:
+                    # Clean up temp directory
+                    if os.path.exists(temp_extract_dir):
+                        shutil.rmtree(temp_extract_dir)
+            else:
+                print(f"      ✓ Downloaded: {filename}")
             
         except Exception as e:
             print(f"      ✗ Download failed: {e}")

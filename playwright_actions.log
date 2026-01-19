@@ -1,0 +1,934 @@
+2026-01-18 22:07:24,032 | INFO | Starting Playwright Indexing Automation...
+2026-01-18 22:07:24,928 | INFO | Navigating to: https://vmrdev.com/vmr/main.do#
+2026-01-18 22:07:29,393 | INFO | Authenticating as: tvshr_sahil
+2026-01-18 22:07:59,473 | ERROR | Critical error during automation: Page.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("button.btn-primary")
+    - locator resolved to 3 elements. Proceeding with the first one: <button id="login" type="button" class="btn btn-primary" onclick="sessionLogOut(event)">Login Here</button>
+  - attempting click action
+    2 × waiting for element to be visible, enabled and stable
+      - element is not visible
+    - retrying click action
+    - waiting 20ms
+    2 × waiting for element to be visible, enabled and stable
+      - element is not visible
+    - retrying click action
+      - waiting 100ms
+    57 × waiting for element to be visible, enabled and stable
+       - element is not visible
+     - retrying click action
+       - waiting 500ms
+Traceback (most recent call last):
+  File "C:\Users\Anuj\ViewMyRecords\migration-prototype\automated_indexer.py", line 69, in automate_indexing
+    # 2. Upload Logic
+  File "C:\Users\Anuj\ViewMyRecords\migration-prototype\venv\Lib\site-packages\playwright\sync_api\_generated.py", line 9958, in click
+    self._sync(
+  File "C:\Users\Anuj\ViewMyRecords\migration-prototype\venv\Lib\site-packages\playwright\_impl\_sync_base.py", line 115, in _sync
+    return task.result()
+           ^^^^^^^^^^^^^
+  File "C:\Users\Anuj\ViewMyRecords\migration-prototype\venv\Lib\site-packages\playwright\_impl\_page.py", line 854, in click
+    return await self._main_frame._click(**locals_to_params(locals()))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Anuj\ViewMyRecords\migration-prototype\venv\Lib\site-packages\playwright\_impl\_frame.py", line 566, in _click
+    await self._channel.send("click", self._timeout, locals_to_params(locals()))
+  File "C:\Users\Anuj\ViewMyRecords\migration-prototype\venv\Lib\site-packages\playwright\_impl\_connection.py", line 69, in send
+    return await self._connection.wrap_api_call(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Anuj\ViewMyRecords\migration-prototype\venv\Lib\site-packages\playwright\_impl\_connection.py", line 559, in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+playwright._impl._errors.TimeoutError: Page.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("button.btn-primary")
+    - locator resolved to 3 elements. Proceeding with the first one: <button id="login" type="button" class="btn btn-primary" onclick="sessionLogOut(event)">Login Here</button>
+  - attempting click action
+    2 × waiting for element to be visible, enabled and stable
+      - element is not visible
+    - retrying click action
+    - waiting 20ms
+    2 × waiting for element to be visible, enabled and stable
+      - element is not visible
+    - retrying click action
+      - waiting 100ms
+    57 × waiting for element to be visible, enabled and stable
+       - element is not visible
+     - retrying click action
+       - waiting 500ms
+
+2026-01-18 22:07:59,555 | INFO | Browser closed.
+2026-01-18 22:08:28,068 | INFO | Starting Playwright Indexing Automation (Dry Run: True, Headless: True)...
+2026-01-18 22:08:28,205 | INFO | Navigating to: https://vmrdev.com/vmr/main.do#
+2026-01-18 22:08:29,979 | INFO | Authenticating as: tvshr_sahil
+2026-01-18 22:09:00,039 | ERROR | Automation failed: Page.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("button.btn-primary")
+    - locator resolved to 3 elements. Proceeding with the first one: <button id="login" type="button" class="btn btn-primary" onclick="sessionLogOut(event)">Login Here</button>
+  - attempting click action
+    2 × waiting for element to be visible, enabled and stable
+      - element is not visible
+    - retrying click action
+    - waiting 20ms
+    2 × waiting for element to be visible, enabled and stable
+      - element is not visible
+    - retrying click action
+      - waiting 100ms
+    57 × waiting for element to be visible, enabled and stable
+       - element is not visible
+     - retrying click action
+       - waiting 500ms
+Traceback (most recent call last):
+  File "C:\Users\Anuj\ViewMyRecords\migration-prototype\automated_indexer.py", line 62, in automate_indexing
+    page.click("button.btn-primary")
+  File "C:\Users\Anuj\ViewMyRecords\migration-prototype\venv\Lib\site-packages\playwright\sync_api\_generated.py", line 9958, in click
+    self._sync(
+  File "C:\Users\Anuj\ViewMyRecords\migration-prototype\venv\Lib\site-packages\playwright\_impl\_sync_base.py", line 115, in _sync
+    return task.result()
+           ^^^^^^^^^^^^^
+  File "C:\Users\Anuj\ViewMyRecords\migration-prototype\venv\Lib\site-packages\playwright\_impl\_page.py", line 854, in click
+    return await self._main_frame._click(**locals_to_params(locals()))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Anuj\ViewMyRecords\migration-prototype\venv\Lib\site-packages\playwright\_impl\_frame.py", line 566, in _click
+    await self._channel.send("click", self._timeout, locals_to_params(locals()))
+  File "C:\Users\Anuj\ViewMyRecords\migration-prototype\venv\Lib\site-packages\playwright\_impl\_connection.py", line 69, in send
+    return await self._connection.wrap_api_call(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Anuj\ViewMyRecords\migration-prototype\venv\Lib\site-packages\playwright\_impl\_connection.py", line 559, in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+playwright._impl._errors.TimeoutError: Page.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("button.btn-primary")
+    - locator resolved to 3 elements. Proceeding with the first one: <button id="login" type="button" class="btn btn-primary" onclick="sessionLogOut(event)">Login Here</button>
+  - attempting click action
+    2 × waiting for element to be visible, enabled and stable
+      - element is not visible
+    - retrying click action
+    - waiting 20ms
+    2 × waiting for element to be visible, enabled and stable
+      - element is not visible
+    - retrying click action
+      - waiting 100ms
+    57 × waiting for element to be visible, enabled and stable
+       - element is not visible
+     - retrying click action
+       - waiting 500ms
+
+2026-01-18 22:14:49,380 | INFO | Starting Playwright Indexing Automation (Dry Run: True, Headless: True)...
+2026-01-18 22:14:49,598 | INFO | Navigating to: https://vmrdev.com/vmr/main.do#
+2026-01-18 22:14:51,328 | INFO | Authenticating as: tvshr_sahil
+2026-01-18 22:15:21,402 | ERROR | Critical automation failure: Page.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("#login")
+    - locator resolved to <button id="login" type="button" class="btn btn-primary" onclick="sessionLogOut(event)">Login Here</button>
+  - attempting click action
+    2 × waiting for element to be visible, enabled and stable
+      - element is not visible
+    - retrying click action
+    - waiting 20ms
+    2 × waiting for element to be visible, enabled and stable
+      - element is not visible
+    - retrying click action
+      - waiting 100ms
+    58 × waiting for element to be visible, enabled and stable
+       - element is not visible
+     - retrying click action
+       - waiting 500ms
+Traceback (most recent call last):
+  File "C:\Users\Anuj\ViewMyRecords\migration-prototype\automated_indexer.py", line 65, in automate_indexing
+    page.click("#login")
+  File "C:\Users\Anuj\ViewMyRecords\migration-prototype\venv\Lib\site-packages\playwright\sync_api\_generated.py", line 9958, in click
+    self._sync(
+  File "C:\Users\Anuj\ViewMyRecords\migration-prototype\venv\Lib\site-packages\playwright\_impl\_sync_base.py", line 115, in _sync
+    return task.result()
+           ^^^^^^^^^^^^^
+  File "C:\Users\Anuj\ViewMyRecords\migration-prototype\venv\Lib\site-packages\playwright\_impl\_page.py", line 854, in click
+    return await self._main_frame._click(**locals_to_params(locals()))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Anuj\ViewMyRecords\migration-prototype\venv\Lib\site-packages\playwright\_impl\_frame.py", line 566, in _click
+    await self._channel.send("click", self._timeout, locals_to_params(locals()))
+  File "C:\Users\Anuj\ViewMyRecords\migration-prototype\venv\Lib\site-packages\playwright\_impl\_connection.py", line 69, in send
+    return await self._connection.wrap_api_call(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Anuj\ViewMyRecords\migration-prototype\venv\Lib\site-packages\playwright\_impl\_connection.py", line 559, in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+playwright._impl._errors.TimeoutError: Page.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("#login")
+    - locator resolved to <button id="login" type="button" class="btn btn-primary" onclick="sessionLogOut(event)">Login Here</button>
+  - attempting click action
+    2 × waiting for element to be visible, enabled and stable
+      - element is not visible
+    - retrying click action
+    - waiting 20ms
+    2 × waiting for element to be visible, enabled and stable
+      - element is not visible
+    - retrying click action
+      - waiting 100ms
+    58 × waiting for element to be visible, enabled and stable
+       - element is not visible
+     - retrying click action
+       - waiting 500ms
+
+2026-01-18 22:22:50,563 | INFO | Starting Playwright Indexing Automation (Dry Run: True, Headless: True)...
+2026-01-18 22:22:51,454 | INFO | Navigating to login page: https://vmrdev.com/vmr/main.do#
+2026-01-18 22:22:56,534 | INFO | Login Attempt 1: Filling credentials...
+2026-01-18 22:23:26,802 | ERROR |   Login attempt 1 failed: Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("button[type='submit'], input[type='submit'], input[type='image'][src*='login'], #login").first
+    - locator resolved to <button id="login" type="button" class="btn btn-primary" onclick="sessionLogOut(event)">Login Here</button>
+  - attempting click action
+    2 × waiting for element to be visible, enabled and stable
+      - element is not visible
+    - retrying click action
+    - waiting 20ms
+    2 × waiting for element to be visible, enabled and stable
+      - element is not visible
+    - retrying click action
+      - waiting 100ms
+    57 × waiting for element to be visible, enabled and stable
+       - element is not visible
+     - retrying click action
+       - waiting 500ms
+
+2026-01-18 22:23:32,076 | INFO | Login Attempt 2: Filling credentials...
+2026-01-18 22:24:02,116 | ERROR |   Login attempt 2 failed: Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("button[type='submit'], input[type='submit'], input[type='image'][src*='login'], #login").first
+    - locator resolved to <button id="login" type="button" class="btn btn-primary" onclick="sessionLogOut(event)">Login Here</button>
+  - attempting click action
+    2 × waiting for element to be visible, enabled and stable
+      - element is not visible
+    - retrying click action
+    - waiting 20ms
+    2 × waiting for element to be visible, enabled and stable
+      - element is not visible
+    - retrying click action
+      - waiting 100ms
+    57 × waiting for element to be visible, enabled and stable
+       - element is not visible
+     - retrying click action
+       - waiting 500ms
+
+2026-01-18 22:24:07,233 | INFO | Login Attempt 3: Filling credentials...
+2026-01-18 22:24:37,279 | ERROR |   Login attempt 3 failed: Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("button[type='submit'], input[type='submit'], input[type='image'][src*='login'], #login").first
+    - locator resolved to <button id="login" type="button" class="btn btn-primary" onclick="sessionLogOut(event)">Login Here</button>
+  - attempting click action
+    2 × waiting for element to be visible, enabled and stable
+      - element is not visible
+    - retrying click action
+    - waiting 20ms
+    2 × waiting for element to be visible, enabled and stable
+      - element is not visible
+    - retrying click action
+      - waiting 100ms
+    57 × waiting for element to be visible, enabled and stable
+       - element is not visible
+     - retrying click action
+       - waiting 500ms
+
+2026-01-18 22:24:37,287 | ERROR | Failed to authenticate. Aborting.
+2026-01-18 22:25:36,969 | INFO | Starting Playwright Indexing Automation (Dry Run: True, Headless: True)...
+2026-01-18 22:25:37,185 | INFO | Navigating to login page: https://vmrdev.com/vmr/main.do#
+2026-01-18 22:25:40,000 | INFO | Login Attempt 1: Filling credentials...
+2026-01-18 22:25:45,549 | INFO | Navigating into: Group or Department
+2026-01-18 22:25:48,739 | INFO | Navigating into: HR
+2026-01-18 22:25:50,873 | INFO | Navigating into: Live Employee
+2026-01-18 22:25:52,996 | INFO | [Dry Run] Would upload folder: restructured_output
+2026-01-18 22:25:52,996 | INFO | Checking indexing for 8 files.
+2026-01-18 22:25:52,996 | INFO | --- Processing: indexing_manifest.xlsx ---
+2026-01-18 22:25:52,998 | ERROR | Metadata not found for: indexing_manifest.xlsx. Skipping.
+2026-01-18 22:25:52,998 | INFO | --- Processing: indexing_manifest.xslx.xlsx ---
+2026-01-18 22:25:52,998 | ERROR | Metadata not found for: indexing_manifest.xslx.xlsx. Skipping.
+2026-01-18 22:25:52,999 | INFO | --- Processing: ~$indexing_manifest.xlsx ---
+2026-01-18 22:25:52,999 | ERROR | Metadata not found for: ~$indexing_manifest.xlsx. Skipping.
+2026-01-18 22:25:52,999 | INFO | --- Processing: MAVROS (1).pdf ---
+2026-01-18 22:25:53,043 | WARNING | File 'MAVROS (1).pdf' not visible in UI. Skipping.
+2026-01-18 22:25:53,043 | INFO | --- Processing: resume.md ---
+2026-01-18 22:25:53,111 | WARNING | File 'resume.md' not visible in UI. Skipping.
+2026-01-18 22:25:53,112 | INFO | --- Processing: Sahil_Jadhav_Resume (6).pdf ---
+2026-01-18 22:25:53,193 | WARNING | File 'Sahil_Jadhav_Resume (6).pdf' not visible in UI. Skipping.
+2026-01-18 22:25:53,196 | INFO | --- Processing: superstore (Repaired).xlsx ---
+2026-01-18 22:25:53,237 | WARNING | File 'superstore (Repaired).xlsx' not visible in UI. Skipping.
+2026-01-18 22:25:53,237 | INFO | --- Processing: demo_Invoice.pdf ---
+2026-01-18 22:25:53,250 | WARNING | File 'demo_Invoice.pdf' not visible in UI. Skipping.
+2026-01-18 22:25:53,250 | INFO | Automation task reached end.
+2026-01-18 22:28:33,916 | INFO | Starting Playwright Indexing Automation (Dry Run: True, Headless: True)...
+2026-01-18 22:28:34,126 | INFO | Navigating to login page: https://vmrdev.com/vmr/main.do#
+2026-01-18 22:28:36,834 | INFO | Login Attempt 1: Filling credentials...
+2026-01-18 22:28:42,123 | WARNING | [Session Conflict] Clearing conflict...
+2026-01-18 22:28:46,069 | INFO | Navigating into: Group or Department
+2026-01-18 22:28:49,073 | INFO | Navigating into: HR
+2026-01-18 22:28:51,196 | INFO | Navigating into: Live Employee
+2026-01-18 22:28:53,252 | INFO | [Dry Run] Would upload folder: restructured_output
+2026-01-18 22:28:53,252 | INFO | Checking indexing for 8 files.
+2026-01-18 22:28:53,252 | INFO | --- Processing: indexing_manifest.xlsx ---
+2026-01-18 22:28:53,252 | ERROR | Metadata not found for: indexing_manifest.xlsx. Skipping.
+2026-01-18 22:28:53,252 | INFO | --- Processing: indexing_manifest.xslx.xlsx ---
+2026-01-18 22:28:53,254 | ERROR | Metadata not found for: indexing_manifest.xslx.xlsx. Skipping.
+2026-01-18 22:28:53,254 | INFO | --- Processing: ~$indexing_manifest.xlsx ---
+2026-01-18 22:28:53,254 | ERROR | Metadata not found for: ~$indexing_manifest.xlsx. Skipping.
+2026-01-18 22:28:53,254 | INFO | --- Processing: MAVROS (1).pdf ---
+2026-01-18 22:28:53,257 | WARNING | File 'MAVROS (1).pdf' not visible in UI. Skipping.
+2026-01-18 22:28:53,257 | INFO | --- Processing: resume.md ---
+2026-01-18 22:28:53,260 | WARNING | File 'resume.md' not visible in UI. Skipping.
+2026-01-18 22:28:53,260 | INFO | --- Processing: Sahil_Jadhav_Resume (6).pdf ---
+2026-01-18 22:28:53,265 | WARNING | File 'Sahil_Jadhav_Resume (6).pdf' not visible in UI. Skipping.
+2026-01-18 22:28:53,265 | INFO | --- Processing: superstore (Repaired).xlsx ---
+2026-01-18 22:28:53,269 | WARNING | File 'superstore (Repaired).xlsx' not visible in UI. Skipping.
+2026-01-18 22:28:53,269 | INFO | --- Processing: demo_Invoice.pdf ---
+2026-01-18 22:28:53,274 | WARNING | File 'demo_Invoice.pdf' not visible in UI. Skipping.
+2026-01-18 22:28:53,275 | INFO | Automation task reached end.
+2026-01-18 22:29:23,782 | INFO | Starting Playwright Indexing Automation (Dry Run: False, Headless: True)...
+2026-01-18 22:29:24,023 | INFO | Navigating to login page: https://vmrdev.com/vmr/main.do#
+2026-01-18 22:29:26,383 | INFO | Login Attempt 1: Filling credentials...
+2026-01-18 22:29:31,709 | WARNING | [Session Conflict] Clearing conflict...
+2026-01-18 22:29:36,147 | INFO | Navigating into: Group or Department
+2026-01-18 22:29:39,993 | INFO | Navigating into: HR
+2026-01-18 22:29:42,044 | INFO | Navigating into: Live Employee
+2026-01-18 22:29:44,092 | INFO | Initiating Upload for folder: restructured_output
+2026-01-18 22:29:44,150 | INFO | Uploading 8 files...
+2026-01-18 22:29:44,180 | ERROR | Automation failed: FileChooser.set_files: Error: [webkitdirectory] input requires passing a path to a directory
+Traceback (most recent call last):
+  File "C:\Users\Anuj\ViewMyRecords\migration-prototype\automated_indexer.py", line 164, in automate_indexing
+    file_chooser.set_files(all_files)
+  File "C:\Users\Anuj\ViewMyRecords\migration-prototype\venv\Lib\site-packages\playwright\sync_api\_generated.py", line 3233, in set_files
+    self._sync(
+  File "C:\Users\Anuj\ViewMyRecords\migration-prototype\venv\Lib\site-packages\playwright\_impl\_sync_base.py", line 115, in _sync
+    return task.result()
+           ^^^^^^^^^^^^^
+  File "C:\Users\Anuj\ViewMyRecords\migration-prototype\venv\Lib\site-packages\playwright\_impl\_file_chooser.py", line 57, in set_files
+    await self._element_handle.set_input_files(files, timeout, noWaitAfter)
+  File "C:\Users\Anuj\ViewMyRecords\migration-prototype\venv\Lib\site-packages\playwright\_impl\_element_handle.py", line 228, in set_input_files
+    await self._channel.send(
+  File "C:\Users\Anuj\ViewMyRecords\migration-prototype\venv\Lib\site-packages\playwright\_impl\_connection.py", line 69, in send
+    return await self._connection.wrap_api_call(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Anuj\ViewMyRecords\migration-prototype\venv\Lib\site-packages\playwright\_impl\_connection.py", line 559, in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+playwright._impl._errors.Error: FileChooser.set_files: Error: [webkitdirectory] input requires passing a path to a directory
+2026-01-18 22:30:59,439 | INFO | Starting Playwright Indexing Automation (Dry Run: True, Headless: True)...
+2026-01-18 22:30:59,811 | INFO | Navigating to login page: https://vmrdev.com/vmr/main.do#
+2026-01-18 22:31:02,161 | INFO | Login Attempt 1: Filling credentials...
+2026-01-18 22:31:07,704 | WARNING | [Session Conflict] Clearing conflict...
+2026-01-18 22:31:14,579 | INFO | Login successful!
+2026-01-18 22:31:14,579 | INFO | Navigating into: Group or Department
+2026-01-18 22:31:17,788 | INFO | Navigating into: HR
+2026-01-18 22:31:19,846 | INFO | Navigating into: Live Employee
+2026-01-18 22:31:21,889 | INFO | [Dry Run] Would upload folder: restructured_output
+2026-01-18 22:31:21,890 | INFO | Checking indexing for 4 files.
+2026-01-18 22:31:21,890 | INFO | --- Processing: MAVROS (1).pdf ---
+2026-01-18 22:31:21,893 | WARNING | File 'MAVROS (1).pdf' not visible in UI. Skipping.
+2026-01-18 22:31:21,894 | INFO | --- Processing: resume.md ---
+2026-01-18 22:31:21,897 | WARNING | File 'resume.md' not visible in UI. Skipping.
+2026-01-18 22:31:21,897 | INFO | --- Processing: Sahil_Jadhav_Resume (6).pdf ---
+2026-01-18 22:31:21,901 | WARNING | File 'Sahil_Jadhav_Resume (6).pdf' not visible in UI. Skipping.
+2026-01-18 22:31:21,902 | INFO | --- Processing: demo_Invoice.pdf ---
+2026-01-18 22:31:21,905 | WARNING | File 'demo_Invoice.pdf' not visible in UI. Skipping.
+2026-01-18 22:31:21,905 | INFO | Automation task reached end.
+2026-01-18 22:32:13,446 | INFO | Starting Playwright Indexing Automation (Dry Run: False, Headless: True)...
+2026-01-18 22:32:13,634 | INFO | Navigating to login page: https://vmrdev.com/vmr/main.do#
+2026-01-18 22:32:16,102 | INFO | Login Attempt 1: Filling credentials...
+2026-01-18 22:32:21,417 | WARNING | [Session Conflict] Clearing conflict...
+2026-01-18 22:32:25,809 | INFO | Login successful!
+2026-01-18 22:32:25,809 | INFO | Navigating into: Group or Department
+2026-01-18 22:32:28,852 | INFO | Navigating into: HR
+2026-01-18 22:32:30,945 | INFO | Navigating into: Live Employee
+2026-01-18 22:32:33,023 | INFO | Initiating Upload for folder: restructured_output
+2026-01-18 22:32:33,095 | INFO | Uploading directory: C:\Users\Anuj\ViewMyRecords\migration-prototype\restructured_output
+2026-01-18 22:32:33,129 | INFO | Waiting for upload completion...
+2026-01-18 22:32:48,148 | INFO | Checking indexing for 4 files.
+2026-01-18 22:32:48,149 | INFO | --- Processing: MAVROS (1).pdf ---
+2026-01-18 22:32:48,158 | WARNING | File 'MAVROS (1).pdf' not visible in UI. Skipping.
+2026-01-18 22:32:48,159 | INFO | --- Processing: resume.md ---
+2026-01-18 22:32:48,164 | WARNING | File 'resume.md' not visible in UI. Skipping.
+2026-01-18 22:32:48,164 | INFO | --- Processing: Sahil_Jadhav_Resume (6).pdf ---
+2026-01-18 22:32:48,169 | WARNING | File 'Sahil_Jadhav_Resume (6).pdf' not visible in UI. Skipping.
+2026-01-18 22:32:48,169 | INFO | --- Processing: demo_Invoice.pdf ---
+2026-01-18 22:32:48,175 | WARNING | File 'demo_Invoice.pdf' not visible in UI. Skipping.
+2026-01-18 22:32:48,175 | INFO | Automation task reached end.
+2026-01-18 22:38:59,370 | INFO | Starting Playwright Indexing Automation (Dry Run: True, Headless: True)...
+2026-01-18 22:38:59,544 | INFO | Navigating to login page: https://vmrdev.com/vmr/main.do#
+2026-01-18 22:39:01,888 | INFO | Login Attempt 1: Filling credentials...
+2026-01-18 22:39:07,216 | WARNING | [Session Conflict] Clearing conflict...
+2026-01-18 22:39:11,645 | INFO | Login successful!
+2026-01-18 22:39:11,645 | INFO | Navigating into: Group or Department_structured
+2026-01-18 22:39:15,236 | INFO | Navigating into: HR
+2026-01-18 22:39:17,329 | INFO | Navigating into: Live Employee
+2026-01-18 22:39:19,402 | INFO | [Dry Run] Would upload folder: restructured_output
+2026-01-18 22:39:19,405 | INFO | Processing 4 local files.
+2026-01-18 22:39:19,406 | INFO | --- Processing: HR\Live Employee\1997\E SAHILJADHAV(12345) / MAVROS (1).pdf ---
+2026-01-18 22:39:19,407 | INFO | Entering subfolder: HR\Live Employee\1997\E SAHILJADHAV(12345)
+2026-01-18 22:39:49,421 | WARNING | Could not enter subfolder HR\Live Employee\1997\E SAHILJADHAV(12345): Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("span.mail-sender").filter(has_text="HR").first
+
+2026-01-18 22:39:49,431 | WARNING | File 'MAVROS (1).pdf' not visible in current UI view. Skipping.
+2026-01-18 22:39:50,466 | INFO | --- Processing: HR\Live Employee\1997\E TAMILSELVEN (13356) / resume.md ---
+2026-01-18 22:39:50,466 | INFO | Entering subfolder: HR\Live Employee\1997\E TAMILSELVEN (13356)
+2026-01-18 22:40:20,477 | WARNING | Could not enter subfolder HR\Live Employee\1997\E TAMILSELVEN (13356): Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("span.mail-sender").filter(has_text="HR").first
+
+2026-01-18 22:40:20,486 | WARNING | File 'resume.md' not visible in current UI view. Skipping.
+2026-01-18 22:40:21,556 | INFO | --- Processing: HR\Live Employee\1997\E TAMILSELVEN (13356) / Sahil_Jadhav_Resume (6).pdf ---
+2026-01-18 22:40:21,558 | INFO | Entering subfolder: HR\Live Employee\1997\E TAMILSELVEN (13356)
+2026-01-18 22:40:51,564 | WARNING | Could not enter subfolder HR\Live Employee\1997\E TAMILSELVEN (13356): Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("span.mail-sender").filter(has_text="HR").first
+
+2026-01-18 22:40:51,569 | WARNING | File 'Sahil_Jadhav_Resume (6).pdf' not visible in current UI view. Skipping.
+2026-01-18 22:40:52,610 | INFO | --- Processing: HR\Seperated Employee\1999\E_DEVRAM(23234) / demo_Invoice.pdf ---
+2026-01-18 22:40:52,611 | INFO | Entering subfolder: HR\Seperated Employee\1999\E_DEVRAM(23234)
+2026-01-18 22:41:22,623 | WARNING | Could not enter subfolder HR\Seperated Employee\1999\E_DEVRAM(23234): Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("span.mail-sender").filter(has_text="HR").first
+
+2026-01-18 22:41:22,632 | WARNING | File 'demo_Invoice.pdf' not visible in current UI view. Skipping.
+2026-01-18 22:41:23,650 | INFO | --- Processing: {'name': 'MAVROS (1).pdf', 'rel_path': 'HR\\Live Employee\\1997\\E SAHILJADHAV(12345)'} ---
+2026-01-18 22:41:23,652 | ERROR | Automation failed: 'in <string>' requires string as left operand, not dict
+Traceback (most recent call last):
+  File "C:\Users\Anuj\ViewMyRecords\migration-prototype\automated_indexer.py", line 220, in automate_indexing
+    page.wait_for_timeout(1500)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Anuj\ViewMyRecords\migration-prototype\automated_indexer.py", line 41, in get_metadata
+    # Match by checking if original filename is in metadata filename
+                                       ^^^^^^^^^^^^^^^^^^^^^
+TypeError: 'in <string>' requires string as left operand, not dict
+2026-01-18 22:42:10,602 | INFO | Starting Playwright Indexing Automation (Dry Run: False, Headless: True)...
+2026-01-18 22:42:10,794 | INFO | Navigating to login page: https://vmrdev.com/vmr/main.do#
+2026-01-18 22:42:14,335 | INFO | Login Attempt 1: Filling credentials...
+2026-01-18 22:42:19,648 | WARNING | [Session Conflict] Clearing conflict...
+2026-01-18 22:42:25,617 | INFO | Login successful!
+2026-01-18 22:42:25,618 | INFO | Navigating to: Group or Department_structured
+2026-01-18 22:42:28,705 | INFO | Initiating Upload for structure: restructured_output
+2026-01-18 22:42:28,787 | INFO | Uploading directory: C:\Users\Anuj\ViewMyRecords\migration-prototype\restructured_output
+2026-01-18 22:42:28,809 | INFO | Waiting for upload (this process can be manually finished if needed)...
+2026-01-18 22:42:38,821 | INFO | Processing 4 local files.
+2026-01-18 22:42:38,821 | INFO | --- Processing: MAVROS (1).pdf ---
+2026-01-18 22:42:38,828 | WARNING | File 'MAVROS (1).pdf' not visible. Skipping.
+2026-01-18 22:42:38,829 | INFO | --- Processing: resume.md ---
+2026-01-18 22:42:38,833 | WARNING | File 'resume.md' not visible. Skipping.
+2026-01-18 22:42:38,833 | INFO | --- Processing: Sahil_Jadhav_Resume (6).pdf ---
+2026-01-18 22:42:38,837 | WARNING | File 'Sahil_Jadhav_Resume (6).pdf' not visible. Skipping.
+2026-01-18 22:42:38,837 | INFO | --- Processing: demo_Invoice.pdf ---
+2026-01-18 22:42:38,840 | WARNING | File 'demo_Invoice.pdf' not visible. Skipping.
+2026-01-18 22:42:38,841 | INFO | Automation task completed.
+2026-01-18 22:44:22,204 | INFO | Starting Playwright Indexing Automation (Dry Run: True, Headless: True)...
+2026-01-18 22:44:22,391 | INFO | Navigating to login page: https://vmrdev.com/vmr/main.do#
+2026-01-18 22:44:24,782 | INFO | Login Attempt 1: Filling credentials...
+2026-01-18 22:44:30,109 | WARNING | [Session Conflict] Clearing conflict...
+2026-01-18 22:44:34,006 | INFO | Login successful!
+2026-01-18 22:44:34,009 | INFO | Found 3 folders with files to index.
+2026-01-18 22:44:34,010 | INFO | --- Folder: HR\Live Employee\1997\E SAHILJADHAV(12345) (1 files) ---
+2026-01-18 22:44:37,623 | INFO | Navigating into: HR
+2026-01-18 22:44:39,715 | INFO | Navigating into: Live Employee
+2026-01-18 22:44:41,821 | INFO | Navigating into: 1997
+2026-01-18 22:44:43,911 | INFO | Navigating into: E SAHILJADHAV(12345)
+2026-01-18 22:44:45,999 | INFO | Processing file: MAVROS (1).pdf
+2026-01-18 22:44:46,006 | WARNING | File 'MAVROS (1).pdf' not found in current UI grid. Skipping.
+2026-01-18 22:44:46,006 | INFO | --- Folder: HR\Live Employee\1997\E TAMILSELVEN (13356) (2 files) ---
+2026-01-18 22:45:18,042 | ERROR | Automation failed: Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("span.mail-sender").filter(has_text="Group or Department_structured").first
+Traceback (most recent call last):
+  File "C:\Users\Anuj\ViewMyRecords\migration-prototype\automated_indexer.py", line 180, in automate_indexing
+    page.locator("span.mail-sender").filter(has_text="Group or Department_structured").first.click()
+  File "C:\Users\Anuj\ViewMyRecords\migration-prototype\venv\Lib\site-packages\playwright\sync_api\_generated.py", line 15637, in click
+    self._sync(
+  File "C:\Users\Anuj\ViewMyRecords\migration-prototype\venv\Lib\site-packages\playwright\_impl\_sync_base.py", line 115, in _sync
+    return task.result()
+           ^^^^^^^^^^^^^
+  File "C:\Users\Anuj\ViewMyRecords\migration-prototype\venv\Lib\site-packages\playwright\_impl\_locator.py", line 162, in click
+    return await self._frame._click(self._selector, strict=True, **params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Anuj\ViewMyRecords\migration-prototype\venv\Lib\site-packages\playwright\_impl\_frame.py", line 566, in _click
+    await self._channel.send("click", self._timeout, locals_to_params(locals()))
+  File "C:\Users\Anuj\ViewMyRecords\migration-prototype\venv\Lib\site-packages\playwright\_impl\_connection.py", line 69, in send
+    return await self._connection.wrap_api_call(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Anuj\ViewMyRecords\migration-prototype\venv\Lib\site-packages\playwright\_impl\_connection.py", line 559, in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+playwright._impl._errors.TimeoutError: Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("span.mail-sender").filter(has_text="Group or Department_structured").first
+
+2026-01-18 22:47:07,807 | INFO | Starting Playwright Indexing (Dry Run: True, Headless: True)...
+2026-01-18 22:47:07,963 | INFO | Navigating to login page: https://vmrdev.com/vmr/main.do#
+2026-01-18 22:47:10,226 | INFO | Login Attempt 1: Filling credentials...
+2026-01-18 22:47:15,533 | WARNING | [Session Conflict] Clearing conflict...
+2026-01-18 22:47:19,437 | INFO | Login successful!
+2026-01-18 22:47:19,440 | INFO | Processing 3 folders.
+2026-01-18 22:47:19,441 | INFO | --- Folder: HR\Live Employee\1997\E SAHILJADHAV(12345) ---
+2026-01-18 22:47:21,916 | INFO | Resetting to target parent: Group or Department_structured
+2026-01-18 22:47:23,980 | INFO | Drilling into: HR
+2026-01-18 22:47:26,053 | INFO | Drilling into: Live Employee
+2026-01-18 22:47:28,128 | INFO | Drilling into: 1997
+2026-01-18 22:47:30,201 | INFO | Drilling into: E SAHILJADHAV(12345)
+2026-01-18 22:47:35,291 | INFO | Indexing: MAVROS (1).pdf
+2026-01-18 22:47:35,297 | WARNING | File 'MAVROS (1).pdf' not visible in VMR. Refreshing...
+2026-01-18 22:47:43,527 | INFO | Resetting to target parent: Group or Department_structured
+2026-01-18 22:47:45,617 | INFO | Drilling into: HR
+2026-01-18 22:47:47,694 | INFO | Drilling into: Live Employee
+2026-01-18 22:47:49,777 | INFO | Drilling into: 1997
+2026-01-18 22:47:51,834 | INFO | Drilling into: E SAHILJADHAV(12345)
+2026-01-18 22:47:53,914 | ERROR | FATAL | File 'MAVROS (1).pdf' truly not visible. Skipping.
+2026-01-18 22:47:53,914 | INFO | --- Folder: HR\Live Employee\1997\E TAMILSELVEN (13356) ---
+2026-01-18 22:47:55,924 | INFO | Resetting to target parent: Group or Department_structured
+2026-01-18 22:48:25,935 | ERROR | Error: Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("span.mail-sender").filter(has_text="Group or Department_structured").first
+Traceback (most recent call last):
+  File "C:\Users\Anuj\ViewMyRecords\migration-prototype\automated_indexer.py", line 192, in automate_indexing
+    if not navigate_to_path(page, rel_path):
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Anuj\ViewMyRecords\migration-prototype\automated_indexer.py", line 121, in navigate_to_path
+    page_obj.locator("span.mail-sender").filter(has_text="Group or Department_structured").first.click()
+  File "C:\Users\Anuj\ViewMyRecords\migration-prototype\venv\Lib\site-packages\playwright\sync_api\_generated.py", line 15637, in click
+    self._sync(
+  File "C:\Users\Anuj\ViewMyRecords\migration-prototype\venv\Lib\site-packages\playwright\_impl\_sync_base.py", line 115, in _sync
+    return task.result()
+           ^^^^^^^^^^^^^
+  File "C:\Users\Anuj\ViewMyRecords\migration-prototype\venv\Lib\site-packages\playwright\_impl\_locator.py", line 162, in click
+    return await self._frame._click(self._selector, strict=True, **params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Anuj\ViewMyRecords\migration-prototype\venv\Lib\site-packages\playwright\_impl\_frame.py", line 566, in _click
+    await self._channel.send("click", self._timeout, locals_to_params(locals()))
+  File "C:\Users\Anuj\ViewMyRecords\migration-prototype\venv\Lib\site-packages\playwright\_impl\_connection.py", line 69, in send
+    return await self._connection.wrap_api_call(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Anuj\ViewMyRecords\migration-prototype\venv\Lib\site-packages\playwright\_impl\_connection.py", line 559, in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+playwright._impl._errors.TimeoutError: Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("span.mail-sender").filter(has_text="Group or Department_structured").first
+
+2026-01-18 22:48:55,664 | INFO | Starting Playwright Indexing (Dry Run: False, Headless: True)...
+2026-01-18 22:48:55,825 | INFO | Navigating to login page: https://vmrdev.com/vmr/main.do#
+2026-01-18 22:48:58,302 | INFO | Login Attempt 1: Filling credentials...
+2026-01-18 22:49:03,682 | WARNING | [Session Conflict] Clearing conflict...
+2026-01-18 22:49:07,625 | INFO | Login successful!
+2026-01-18 22:49:07,625 | INFO | Navigation for upload...
+2026-01-18 22:49:10,571 | INFO | Uploading directory: C:\Users\Anuj\ViewMyRecords\migration-prototype\restructured_output
+2026-01-18 22:49:10,602 | INFO | Upload initiated. Waiting 15s...
+2026-01-18 22:49:25,621 | INFO | Processing 3 folders.
+2026-01-18 22:49:25,621 | INFO | --- Folder: HR\Live Employee\1997\E SAHILJADHAV(12345) ---
+2026-01-18 22:49:27,632 | INFO | Resetting to target parent: Group or Department_structured
+2026-01-18 22:49:57,650 | ERROR | Error: Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("span.mail-sender").filter(has_text="Group or Department_structured").first
+Traceback (most recent call last):
+  File "C:\Users\Anuj\ViewMyRecords\migration-prototype\automated_indexer.py", line 192, in automate_indexing
+    if not navigate_to_path(page, rel_path):
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Anuj\ViewMyRecords\migration-prototype\automated_indexer.py", line 121, in navigate_to_path
+    page_obj.locator("span.mail-sender").filter(has_text="Group or Department_structured").first.click()
+  File "C:\Users\Anuj\ViewMyRecords\migration-prototype\venv\Lib\site-packages\playwright\sync_api\_generated.py", line 15637, in click
+    self._sync(
+  File "C:\Users\Anuj\ViewMyRecords\migration-prototype\venv\Lib\site-packages\playwright\_impl\_sync_base.py", line 115, in _sync
+    return task.result()
+           ^^^^^^^^^^^^^
+  File "C:\Users\Anuj\ViewMyRecords\migration-prototype\venv\Lib\site-packages\playwright\_impl\_locator.py", line 162, in click
+    return await self._frame._click(self._selector, strict=True, **params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Anuj\ViewMyRecords\migration-prototype\venv\Lib\site-packages\playwright\_impl\_frame.py", line 566, in _click
+    await self._channel.send("click", self._timeout, locals_to_params(locals()))
+  File "C:\Users\Anuj\ViewMyRecords\migration-prototype\venv\Lib\site-packages\playwright\_impl\_connection.py", line 69, in send
+    return await self._connection.wrap_api_call(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Anuj\ViewMyRecords\migration-prototype\venv\Lib\site-packages\playwright\_impl\_connection.py", line 559, in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+playwright._impl._errors.TimeoutError: Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("span.mail-sender").filter(has_text="Group or Department_structured").first
+
+2026-01-18 22:57:16,464 | INFO | Starting Playwright Indexing (Dry Run: True, Headless: True)...
+2026-01-18 22:57:16,641 | INFO | Navigating to login page: https://vmrdev.com/vmr/main.do#
+2026-01-18 22:57:18,914 | INFO | Login Attempt 1: Filling credentials...
+2026-01-18 22:57:24,180 | WARNING | [Session Conflict] Clearing conflict...
+2026-01-18 22:57:29,096 | INFO | Login successful!
+2026-01-18 22:57:29,097 | INFO | Processing 3 folders.
+2026-01-18 22:57:29,097 | INFO | --- Folder: HR\Live Employee\1997\E SAHILJADHAV(12345) ---
+2026-01-18 22:57:29,098 | INFO | Resetting to root via 'My Records' sidebar...
+2026-01-18 22:57:33,826 | INFO | Entering target parent: Group or Department_structured
+2026-01-18 22:57:35,886 | INFO | Drilling into: HR
+2026-01-18 22:57:37,439 | INFO | Drilling into: Live Employee
+2026-01-18 22:57:39,005 | INFO | Drilling into: 1997
+2026-01-18 22:57:40,557 | INFO | Drilling into: E SAHILJADHAV(12345)
+2026-01-18 22:57:45,125 | INFO | Indexing: MAVROS (1).pdf
+2026-01-18 22:57:45,128 | WARNING | File 'MAVROS (1).pdf' not visible in VMR. Refreshing...
+2026-01-18 22:57:51,329 | INFO | Resetting to root via 'My Records' sidebar...
+2026-01-18 22:57:53,391 | INFO | Entering target parent: Group or Department_structured
+2026-01-18 22:57:56,035 | INFO | Drilling into: HR
+2026-01-18 22:57:57,603 | INFO | Drilling into: Live Employee
+2026-01-18 22:57:59,158 | INFO | Drilling into: 1997
+2026-01-18 22:58:00,738 | INFO | Drilling into: E SAHILJADHAV(12345)
+2026-01-18 22:58:02,293 | ERROR | FATAL | File 'MAVROS (1).pdf' truly not visible. Skipping.
+2026-01-18 22:58:02,293 | INFO | --- Folder: HR\Live Employee\1997\E TAMILSELVEN (13356) ---
+2026-01-18 22:58:02,293 | INFO | Resetting to root via 'My Records' sidebar...
+2026-01-18 22:58:04,347 | INFO | Entering target parent: Group or Department_structured
+2026-01-18 22:58:06,411 | INFO | Drilling into: HR
+2026-01-18 22:58:07,960 | INFO | Drilling into: Live Employee
+2026-01-18 22:58:09,513 | INFO | Drilling into: 1997
+2026-01-18 22:58:11,065 | INFO | Drilling into: E TAMILSELVEN (13356)
+2026-01-18 22:58:15,645 | INFO | Indexing: resume.md
+2026-01-18 22:58:15,650 | WARNING | File 'resume.md' not visible in VMR. Refreshing...
+2026-01-18 22:58:21,816 | INFO | Resetting to root via 'My Records' sidebar...
+2026-01-18 22:58:23,877 | INFO | Entering target parent: Group or Department_structured
+2026-01-18 22:58:25,950 | INFO | Drilling into: HR
+2026-01-18 22:58:27,528 | INFO | Drilling into: Live Employee
+2026-01-18 22:58:29,105 | INFO | Drilling into: 1997
+2026-01-18 22:58:30,679 | INFO | Drilling into: E TAMILSELVEN (13356)
+2026-01-18 22:58:32,256 | ERROR | FATAL | File 'resume.md' truly not visible. Skipping.
+2026-01-18 22:58:32,258 | INFO | Indexing: Sahil_Jadhav_Resume (6).pdf
+2026-01-18 22:58:32,264 | WARNING | File 'Sahil_Jadhav_Resume (6).pdf' not visible in VMR. Refreshing...
+2026-01-18 22:58:37,803 | INFO | Resetting to root via 'My Records' sidebar...
+2026-01-18 22:58:39,890 | INFO | Entering target parent: Group or Department_structured
+2026-01-18 22:58:41,973 | INFO | Drilling into: HR
+2026-01-18 22:58:43,548 | INFO | Drilling into: Live Employee
+2026-01-18 22:58:45,121 | INFO | Drilling into: 1997
+2026-01-18 22:58:46,700 | INFO | Drilling into: E TAMILSELVEN (13356)
+2026-01-18 22:58:48,264 | ERROR | FATAL | File 'Sahil_Jadhav_Resume (6).pdf' truly not visible. Skipping.
+2026-01-18 22:58:48,264 | INFO | --- Folder: HR\Seperated Employee\1999\E_DEVRAM(23234) ---
+2026-01-18 22:58:48,264 | INFO | Resetting to root via 'My Records' sidebar...
+2026-01-18 22:58:50,334 | INFO | Entering target parent: Group or Department_structured
+2026-01-18 22:58:52,424 | INFO | Drilling into: HR
+2026-01-18 22:58:53,985 | INFO | Drilling into: Seperated Employee
+2026-01-18 22:58:55,573 | INFO | Drilling into: 1999
+2026-01-18 22:58:57,150 | INFO | Drilling into: E_DEVRAM(23234)
+2026-01-18 22:59:01,737 | INFO | Indexing: demo_Invoice.pdf
+2026-01-18 22:59:01,751 | WARNING | File 'demo_Invoice.pdf' not visible in VMR. Refreshing...
+2026-01-18 22:59:08,272 | INFO | Resetting to root via 'My Records' sidebar...
+2026-01-18 22:59:10,352 | INFO | Entering target parent: Group or Department_structured
+2026-01-18 22:59:12,442 | INFO | Drilling into: HR
+2026-01-18 22:59:14,018 | INFO | Drilling into: Seperated Employee
+2026-01-18 22:59:15,611 | INFO | Drilling into: 1999
+2026-01-18 22:59:17,186 | INFO | Drilling into: E_DEVRAM(23234)
+2026-01-18 22:59:18,743 | ERROR | FATAL | File 'demo_Invoice.pdf' truly not visible. Skipping.
+2026-01-18 22:59:18,744 | INFO | Automation completed.
+2026-01-18 22:59:59,611 | INFO | Starting Playwright Indexing (Dry Run: False, Headless: True)...
+2026-01-18 22:59:59,821 | INFO | Navigating to login page: https://vmrdev.com/vmr/main.do#
+2026-01-18 23:00:02,118 | INFO | Login Attempt 1: Filling credentials...
+2026-01-18 23:00:07,401 | WARNING | [Session Conflict] Clearing conflict...
+2026-01-18 23:00:13,328 | INFO | Login successful!
+2026-01-18 23:00:13,328 | INFO | Navigation for upload...
+2026-01-18 23:00:18,509 | INFO | Uploading directory: C:\Users\Anuj\ViewMyRecords\migration-prototype\restructured_output
+2026-01-18 23:00:18,537 | INFO | Upload initiated. Waiting 15s...
+2026-01-18 23:00:33,553 | INFO | Processing 3 folders.
+2026-01-18 23:00:33,554 | INFO | --- Folder: HR\Live Employee\1997\E SAHILJADHAV(12345) ---
+2026-01-18 23:00:33,554 | INFO | Resetting to root via 'My Records' sidebar...
+2026-01-18 23:01:03,583 | WARNING | Navigation attempt 1 failed: Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("a:has-text('My Records'), li.active a:has-text('My Records')").first
+    - locator resolved to <a href="#" class="dropdown-toggle" onclick="readonlyforFileView()">…</a>
+  - attempting click action
+    2 × waiting for element to be visible, enabled and stable
+      - element is visible, enabled and stable
+      - scrolling into view if needed
+      - done scrolling
+      - <div id="upload-folder-overlay">…</div> intercepts pointer events
+    - retrying click action
+    - waiting 20ms
+    2 × waiting for element to be visible, enabled and stable
+      - element is visible, enabled and stable
+      - scrolling into view if needed
+      - done scrolling
+      - <div id="upload-folder-overlay">…</div> intercepts pointer events
+    - retrying click action
+      - waiting 100ms
+    55 × waiting for element to be visible, enabled and stable
+       - element is visible, enabled and stable
+       - scrolling into view if needed
+       - done scrolling
+       - <div id="upload-folder-overlay">…</div> intercepts pointer events
+     - retrying click action
+       - waiting 500ms
+
+2026-01-18 23:01:09,843 | INFO | Resetting to root via 'My Records' sidebar...
+2026-01-18 23:01:11,928 | INFO | Entering target parent: Group or Department_structured
+2026-01-18 23:01:14,038 | INFO | Drilling into: HR
+2026-01-18 23:01:15,615 | INFO | Drilling into: Live Employee
+2026-01-18 23:01:17,191 | INFO | Drilling into: 1997
+2026-01-18 23:01:18,788 | INFO | Drilling into: E SAHILJADHAV(12345)
+2026-01-18 23:01:23,394 | INFO | Indexing: MAVROS (1).pdf
+2026-01-18 23:01:23,403 | WARNING | File 'MAVROS (1).pdf' not visible in VMR. Refreshing...
+2026-01-18 23:01:29,609 | INFO | Resetting to root via 'My Records' sidebar...
+2026-01-18 23:01:31,697 | INFO | Entering target parent: Group or Department_structured
+2026-01-18 23:01:33,804 | INFO | Drilling into: HR
+2026-01-18 23:01:35,378 | INFO | Drilling into: Live Employee
+2026-01-18 23:01:36,975 | INFO | Drilling into: 1997
+2026-01-18 23:01:38,536 | INFO | Drilling into: E SAHILJADHAV(12345)
+2026-01-18 23:01:40,117 | ERROR | FATAL | File 'MAVROS (1).pdf' truly not visible. Skipping.
+2026-01-18 23:01:40,117 | INFO | --- Folder: HR\Live Employee\1997\E TAMILSELVEN (13356) ---
+2026-01-18 23:01:40,117 | INFO | Resetting to root via 'My Records' sidebar...
+2026-01-18 23:01:42,184 | INFO | Entering target parent: Group or Department_structured
+2026-01-18 23:01:44,293 | INFO | Drilling into: HR
+2026-01-18 23:01:45,884 | INFO | Drilling into: Live Employee
+2026-01-18 23:01:47,461 | INFO | Drilling into: 1997
+2026-01-18 23:01:49,039 | INFO | Drilling into: E TAMILSELVEN (13356)
+2026-01-18 23:01:53,639 | INFO | Indexing: resume.md
+2026-01-18 23:01:53,649 | WARNING | File 'resume.md' not visible in VMR. Refreshing...
+2026-01-18 23:01:59,848 | INFO | Resetting to root via 'My Records' sidebar...
+2026-01-18 23:02:01,959 | INFO | Entering target parent: Group or Department_structured
+2026-01-18 23:02:04,093 | INFO | Drilling into: HR
+2026-01-18 23:02:05,726 | INFO | Drilling into: Live Employee
+2026-01-18 23:02:07,363 | INFO | Drilling into: 1997
+2026-01-18 23:02:08,984 | INFO | Drilling into: E TAMILSELVEN (13356)
+2026-01-18 23:02:10,628 | ERROR | FATAL | File 'resume.md' truly not visible. Skipping.
+2026-01-18 23:02:10,629 | INFO | Indexing: Sahil_Jadhav_Resume (6).pdf
+2026-01-18 23:02:10,640 | WARNING | File 'Sahil_Jadhav_Resume (6).pdf' not visible in VMR. Refreshing...
+2026-01-18 23:02:16,222 | INFO | Resetting to root via 'My Records' sidebar...
+2026-01-18 23:02:18,330 | INFO | Entering target parent: Group or Department_structured
+2026-01-18 23:02:48,341 | WARNING | Navigation attempt 1 failed: Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("span.mail-sender, a").filter(has_text="Group or Department_structured").first
+
+2026-01-18 23:02:53,601 | INFO | Resetting to root via 'My Records' sidebar...
+2026-01-18 23:03:23,606 | WARNING | Navigation attempt 2 failed: Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("a:has-text('My Records'), li.active a:has-text('My Records')").first
+
+2026-01-18 23:03:28,976 | ERROR | FATAL | File 'Sahil_Jadhav_Resume (6).pdf' truly not visible. Skipping.
+2026-01-18 23:03:28,977 | INFO | --- Folder: HR\Seperated Employee\1999\E_DEVRAM(23234) ---
+2026-01-18 23:03:28,977 | INFO | Resetting to root via 'My Records' sidebar...
+2026-01-18 23:03:58,990 | WARNING | Navigation attempt 1 failed: Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("a:has-text('My Records'), li.active a:has-text('My Records')").first
+
+2026-01-18 23:04:04,211 | INFO | Resetting to root via 'My Records' sidebar...
+2026-01-18 23:04:34,228 | WARNING | Navigation attempt 2 failed: Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("a:has-text('My Records'), li.active a:has-text('My Records')").first
+
+2026-01-18 23:04:39,542 | ERROR | Skipping folder: HR\Seperated Employee\1999\E_DEVRAM(23234)
+2026-01-18 23:04:39,543 | INFO | Automation completed.
+2026-01-18 23:07:23,264 | INFO | Starting Playwright Indexing (Dry Run: False, Headless: True)...
+2026-01-18 23:07:23,452 | INFO | Navigating to login page: https://vmrdev.com/vmr/main.do#
+2026-01-18 23:07:26,137 | INFO | Login Attempt 1: Filling credentials...
+2026-01-18 23:07:31,469 | WARNING | [Session Conflict] Clearing conflict...
+2026-01-18 23:07:34,754 | INFO | Login successful!
+2026-01-18 23:07:34,754 | INFO | Navigation for upload...
+2026-01-18 23:08:10,739 | ERROR | Error: Timeout 30000ms exceeded while waiting for event "filechooser"
+=========================== logs ===========================
+waiting for event "filechooser"
+============================================================
+Traceback (most recent call last):
+  File "C:\Users\Anuj\ViewMyRecords\migration-prototype\automated_indexer.py", line 184, in automate_indexing
+    with page.expect_file_chooser() as fc_info:
+  File "C:\Users\Anuj\ViewMyRecords\migration-prototype\venv\Lib\site-packages\playwright\_impl\_sync_base.py", line 85, in __exit__
+    self._event.value
+  File "C:\Users\Anuj\ViewMyRecords\migration-prototype\venv\Lib\site-packages\playwright\_impl\_sync_base.py", line 59, in value
+    raise exception
+playwright._impl._errors.TimeoutError: Timeout 30000ms exceeded while waiting for event "filechooser"
+=========================== logs ===========================
+waiting for event "filechooser"
+============================================================
+2026-01-18 23:10:27,658 | INFO | Starting VMR Automation (Dry Run: False, Headless: True, Upload: False)...
+2026-01-18 23:10:27,816 | INFO | Navigating to login page: https://vmrdev.com/vmr/main.do#
+2026-01-18 23:10:30,177 | INFO | Login Attempt 1...
+2026-01-18 23:10:35,456 | WARNING | [Session Conflict] Clearing conflict...
+2026-01-18 23:10:40,365 | INFO | Login successful!
+2026-01-18 23:10:40,366 | INFO | Found 3 folders to process.
+2026-01-18 23:10:40,368 | INFO | --- Processing Folder: HR\Live Employee\1997\E SAHILJADHAV(12345) ---
+2026-01-18 23:10:40,378 | INFO | Resetting to root sidebar...
+2026-01-18 23:10:43,953 | INFO | Entering: Group or Department_structured
+2026-01-18 23:10:46,013 | INFO | Drilling into: HR
+2026-01-18 23:10:48,077 | INFO | Drilling into: Live Employee
+2026-01-18 23:10:50,111 | INFO | Drilling into: 1997
+2026-01-18 23:10:52,173 | INFO | Drilling into: E SAHILJADHAV(12345)
+2026-01-18 23:10:57,226 | INFO | File: MAVROS (1).pdf
+2026-01-18 23:10:57,235 | WARNING | File 'MAVROS (1).pdf' not visible. Soft Refresh...
+2026-01-18 23:11:02,250 | ERROR | Skipping MAVROS (1).pdf: Not found in UI.
+2026-01-18 23:11:02,250 | INFO | --- Processing Folder: HR\Live Employee\1997\E TAMILSELVEN (13356) ---
+2026-01-18 23:11:02,256 | INFO | Resetting to root sidebar...
+2026-01-18 23:11:05,272 | INFO | Entering: Group or Department_structured
+2026-01-18 23:11:35,290 | WARNING | Nav failed: Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("span.mail-sender, a").filter(has_text="Group or Department_structured").first
+. Reloading...
+2026-01-18 23:11:40,996 | INFO | Resetting to root sidebar...
+2026-01-18 23:11:44,009 | INFO | Entering: Group or Department_structured
+2026-01-18 23:11:46,063 | INFO | Drilling into: HR
+2026-01-18 23:11:48,106 | INFO | Drilling into: Live Employee
+2026-01-18 23:11:50,133 | INFO | Drilling into: 1997
+2026-01-18 23:11:52,174 | INFO | Drilling into: E TAMILSELVEN (13356)
+2026-01-18 23:11:57,234 | INFO | File: resume.md
+2026-01-18 23:11:57,244 | WARNING | File 'resume.md' not visible. Soft Refresh...
+2026-01-18 23:12:02,259 | ERROR | Skipping resume.md: Not found in UI.
+2026-01-18 23:12:02,259 | INFO | File: Sahil_Jadhav_Resume (6).pdf
+2026-01-18 23:12:02,266 | WARNING | File 'Sahil_Jadhav_Resume (6).pdf' not visible. Soft Refresh...
+2026-01-18 23:12:07,280 | ERROR | Skipping Sahil_Jadhav_Resume (6).pdf: Not found in UI.
+2026-01-18 23:12:07,280 | INFO | --- Processing Folder: HR\Seperated Employee\1999\E_DEVRAM(23234) ---
+2026-01-18 23:12:07,283 | INFO | Resetting to root sidebar...
+2026-01-18 23:12:10,295 | INFO | Entering: Group or Department_structured
+2026-01-18 23:12:40,311 | WARNING | Nav failed: Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("span.mail-sender, a").filter(has_text="Group or Department_structured").first
+. Reloading...
+2026-01-18 23:12:46,704 | INFO | Resetting to root sidebar...
+2026-01-18 23:12:49,730 | INFO | Entering: Group or Department_structured
+2026-01-18 23:12:51,769 | INFO | Drilling into: HR
+2026-01-18 23:12:53,811 | INFO | Drilling into: Seperated Employee
+2026-01-18 23:12:55,852 | INFO | Drilling into: 1999
+2026-01-18 23:12:57,907 | INFO | Drilling into: E_DEVRAM(23234)
+2026-01-18 23:13:02,969 | INFO | File: demo_Invoice.pdf
+2026-01-18 23:13:02,981 | WARNING | File 'demo_Invoice.pdf' not visible. Soft Refresh...
+2026-01-18 23:13:08,004 | ERROR | Skipping demo_Invoice.pdf: Not found in UI.
+2026-01-18 23:13:08,005 | INFO | Task completed.
+2026-01-18 23:36:37,621 | INFO | Starting VMR Indexing (Dry Run: False, Headless: True)...
+2026-01-18 23:36:37,812 | INFO | Navigating to login page: https://vmrdev.com/vmr/main.do#
+2026-01-18 23:36:42,912 | INFO | Login Attempt 1...
+2026-01-18 23:36:48,183 | WARNING | [Session Conflict] Clearing conflict...
+2026-01-18 23:36:52,616 | INFO | Login successful!
+2026-01-18 23:36:52,620 | INFO | Processing 3 folders.
+2026-01-18 23:36:52,621 | INFO | --- Folder: HR\Live Employee\1997\E SAHILJADHAV(12345) ---
+2026-01-18 23:36:52,621 | INFO | Navigating to: Group or Department_structured > HR > Live Employee > 1997 > E SAHILJADHAV(12345)
+2026-01-18 23:37:19,424 | INFO | Indexing: MAVROS (1).pdf
+2026-01-18 23:37:21,339 | INFO | Saving metadata for MAVROS (1).pdf
+2026-01-18 23:37:21,389 | INFO | SUCCESS: MAVROS (1).pdf indexed.
+2026-01-18 23:37:23,393 | INFO | --- Folder: HR\Live Employee\1997\E TAMILSELVEN (13356) ---
+2026-01-18 23:37:23,394 | INFO | Navigating to: Group or Department_structured > HR > Live Employee > 1997 > E TAMILSELVEN (13356)
+2026-01-18 23:37:27,002 | ERROR | Critical Error: Folder not found: Group or Department_structured
+Traceback (most recent call last):
+  File "C:\Users\Anuj\ViewMyRecords\migration-prototype\automated_indexer.py", line 169, in automate_indexing
+    if not navigate_to_path(page, path_to_navigate):
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Anuj\ViewMyRecords\migration-prototype\automated_indexer.py", line 136, in navigate_to_path
+    click_folder(page_obj, folder_name)
+  File "C:\Users\Anuj\ViewMyRecords\migration-prototype\automated_indexer.py", line 117, in click_folder
+    raise Exception(f"Folder not found: {folder_name}")
+Exception: Folder not found: Group or Department_structured
+2026-01-18 23:40:26,849 | INFO | Starting VMR Indexing (Dry Run: False, Headless: True)...
+2026-01-18 23:40:27,021 | INFO | Navigating to login page: https://vmrdev.com/vmr/main.do#
+2026-01-18 23:40:29,516 | INFO | Login Attempt 1...
+2026-01-18 23:40:34,845 | WARNING | [Session Conflict] Clearing conflict...
+2026-01-18 23:40:42,832 | INFO | Login successful!
+2026-01-18 23:40:42,834 | INFO | Processing 3 folders.
+2026-01-18 23:40:42,836 | INFO | --- Folder: HR\Live Employee\1997\E SAHILJADHAV(12345) ---
+2026-01-18 23:40:42,836 | INFO | Navigating to: Group or Department_structured > HR > Live Employee > 1997 > E SAHILJADHAV(12345)
+2026-01-18 23:40:45,868 | ERROR | Critical Error: name 'clear_overlays' is not defined
+Traceback (most recent call last):
+  File "C:\Users\Anuj\ViewMyRecords\migration-prototype\automated_indexer.py", line 190, in automate_indexing
+    if not navigate_to_path(page, path_to_navigate):
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Anuj\ViewMyRecords\migration-prototype\automated_indexer.py", line 146, in navigate_to_path
+    clear_overlays(page_obj)
+    ^^^^^^^^^^^^^^
+NameError: name 'clear_overlays' is not defined
+2026-01-18 23:41:22,990 | INFO | Starting VMR Indexing (Dry Run: False, Headless: True)...
+2026-01-18 23:41:23,171 | INFO | Navigating to login page: https://vmrdev.com/vmr/main.do#
+2026-01-18 23:41:25,535 | INFO | Login Attempt 1...
+2026-01-18 23:41:30,798 | WARNING | [Session Conflict] Clearing conflict...
+2026-01-18 23:41:37,242 | INFO | Login successful!
+2026-01-18 23:41:37,244 | INFO | Processing 3 folders.
+2026-01-18 23:41:37,244 | INFO | --- Folder: HR\Live Employee\1997\E SAHILJADHAV(12345) ---
+2026-01-18 23:41:37,244 | INFO | Navigating to: Group or Department_structured > HR > Live Employee > 1997 > E SAHILJADHAV(12345)
+2026-01-18 23:41:41,829 | INFO | Clicking folder: Group or Department_structured
+2026-01-18 23:41:45,445 | INFO | Clicking folder: HR
+2026-01-18 23:41:49,043 | INFO | Clicking folder: Live Employee
+2026-01-18 23:41:52,616 | INFO | Clicking folder: 1997
+2026-01-18 23:41:56,211 | INFO | Clicking folder: E SAHILJADHAV(12345)
+2026-01-18 23:42:04,783 | INFO | File: MAVROS (1).pdf
+2026-01-18 23:42:06,581 | INFO | Saving metadata for MAVROS (1).pdf
+2026-01-18 23:42:06,593 | INFO | SUCCESS: MAVROS (1).pdf indexed.
+2026-01-18 23:42:08,609 | INFO | --- Folder: HR\Live Employee\1997\E TAMILSELVEN (13356) ---
+2026-01-18 23:42:08,609 | INFO | Navigating to: Group or Department_structured > HR > Live Employee > 1997 > E TAMILSELVEN (13356)
+2026-01-18 23:42:13,211 | ERROR | Critical Error: Folder not found: Group or Department_structured
+Traceback (most recent call last):
+  File "C:\Users\Anuj\ViewMyRecords\migration-prototype\automated_indexer.py", line 199, in automate_indexing
+    if not navigate_to_path(page, path_to_navigate):
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Anuj\ViewMyRecords\migration-prototype\automated_indexer.py", line 168, in navigate_to_path
+    click_folder(page_obj, folder_name)
+  File "C:\Users\Anuj\ViewMyRecords\migration-prototype\automated_indexer.py", line 142, in click_folder
+    raise Exception(f"Folder not found: {folder_name}")
+Exception: Folder not found: Group or Department_structured
+2026-01-18 23:46:07,149 | INFO | Starting VMR Indexing (Dry Run: False, Headless: True)...
+2026-01-18 23:46:07,368 | INFO | Navigating to login page: https://vmrdev.com/vmr/main.do#
+2026-01-18 23:46:09,763 | INFO | Login Attempt 1...
+2026-01-18 23:46:15,084 | WARNING | [Session Conflict] Clearing conflict...
+2026-01-18 23:46:23,653 | INFO | Login successful!
+2026-01-18 23:46:23,657 | INFO | Found 3 folders.
+2026-01-18 23:46:23,657 | INFO | --- Processing Folder: HR\Live Employee\1997\E SAHILJADHAV(12345) ---
+2026-01-18 23:46:23,658 | INFO | Navigating to: Group or Department_structured > HR > Live Employee > 1997 > E SAHILJADHAV(12345)
+2026-01-18 23:46:23,658 | INFO | Resetting navigation to root level...
+2026-01-18 23:46:29,853 | INFO | Clicking folder: Group or Department_structured
+2026-01-18 23:46:33,487 | INFO | Clicking folder: HR
+2026-01-18 23:46:37,113 | INFO | Clicking folder: Live Employee
+2026-01-18 23:46:40,712 | INFO | Clicking folder: 1997
+2026-01-18 23:46:44,313 | INFO | Clicking folder: E SAHILJADHAV(12345)
+2026-01-18 23:46:52,904 | INFO | Checking file: MAVROS (1).pdf
+2026-01-18 23:46:54,806 | INFO | Saving: MAVROS (1).pdf
+2026-01-18 23:46:54,823 | INFO | SUCCESS indexed: MAVROS (1).pdf.
+2026-01-18 23:46:56,826 | INFO | --- Processing Folder: HR\Live Employee\1997\E TAMILSELVEN (13356) ---
+2026-01-18 23:46:56,827 | INFO | Navigating to: Group or Department_structured > HR > Live Employee > 1997 > E TAMILSELVEN (13356)
+2026-01-18 23:46:56,828 | INFO | Resetting navigation to root level...
+2026-01-18 23:47:03,039 | ERROR | Error: Folder not found: Group or Department_structured
+Traceback (most recent call last):
+  File "C:\Users\Anuj\ViewMyRecords\migration-prototype\automated_indexer.py", line 214, in automate_indexing
+    if not navigate_to_path(page, path_to_navigate):
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Anuj\ViewMyRecords\migration-prototype\automated_indexer.py", line 153, in navigate_to_path
+    click_folder(page_obj, folder_name)
+  File "C:\Users\Anuj\ViewMyRecords\migration-prototype\automated_indexer.py", line 109, in click_folder
+    raise Exception(f"Folder not found: {folder_name}")
+Exception: Folder not found: Group or Department_structured
+2026-01-18 23:47:37,100 | INFO | Starting VMR Indexing (Dry Run: False, Headless: True)...
+2026-01-18 23:47:37,277 | INFO | Navigating to login page: https://vmrdev.com/vmr/main.do#
+2026-01-18 23:47:39,571 | INFO | Login Attempt 1...
+2026-01-18 23:47:44,822 | WARNING | [Session Conflict] Clearing conflict...
+2026-01-18 23:47:51,599 | INFO | Login successful!
+2026-01-18 23:47:51,602 | INFO | Found 3 folders.
+2026-01-18 23:47:51,602 | INFO | --- Processing Folder: HR\Live Employee\1997\E SAHILJADHAV(12345) ---
+2026-01-18 23:47:51,604 | INFO | Navigating to: Group or Department_structured > HR > Live Employee > 1997 > E SAHILJADHAV(12345)
+2026-01-18 23:47:51,605 | INFO | Aggressively resetting to root via re-navigation...
+2026-01-18 23:47:57,775 | INFO | Clicking folder: Group or Department_structured
+2026-01-18 23:48:01,390 | INFO | Clicking folder: HR
+2026-01-18 23:48:05,010 | INFO | Clicking folder: Live Employee
+2026-01-18 23:48:08,608 | INFO | Clicking folder: 1997
+2026-01-18 23:48:12,210 | INFO | Clicking folder: E SAHILJADHAV(12345)
+2026-01-18 23:48:20,791 | INFO | Checking file: MAVROS (1).pdf
+2026-01-18 23:48:22,582 | INFO | Saving: MAVROS (1).pdf
+2026-01-18 23:48:22,595 | INFO | SUCCESS indexed: MAVROS (1).pdf.
+2026-01-18 23:48:24,612 | INFO | --- Processing Folder: HR\Live Employee\1997\E TAMILSELVEN (13356) ---
+2026-01-18 23:48:24,613 | INFO | Navigating to: Group or Department_structured > HR > Live Employee > 1997 > E TAMILSELVEN (13356)
+2026-01-18 23:48:24,613 | INFO | Aggressively resetting to root via re-navigation...
+2026-01-18 23:48:30,755 | ERROR | Error: Folder not found: Group or Department_structured
+Traceback (most recent call last):
+  File "C:\Users\Anuj\ViewMyRecords\migration-prototype\automated_indexer.py", line 210, in automate_indexing
+    if not navigate_to_path(page, path_to_navigate):
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Anuj\ViewMyRecords\migration-prototype\automated_indexer.py", line 149, in navigate_to_path
+    click_folder(page_obj, folder_name)
+  File "C:\Users\Anuj\ViewMyRecords\migration-prototype\automated_indexer.py", line 109, in click_folder
+    raise Exception(f"Folder not found: {folder_name}")
+Exception: Folder not found: Group or Department_structured
+2026-01-18 23:53:28,777 | INFO | Starting VMR Indexing (Dry Run: False, Headless: True)...
+2026-01-18 23:53:28,938 | INFO | Navigating to login page: https://vmrdev.com/vmr/main.do#
+2026-01-18 23:53:31,354 | INFO | Login Attempt 1...
+2026-01-18 23:53:36,641 | WARNING | [Session Conflict] Clearing conflict...
+2026-01-18 23:53:45,641 | INFO | Login successful!
+2026-01-18 23:53:45,643 | INFO | Found 3 folders.
+2026-01-18 23:53:45,643 | INFO | --- Processing Folder: HR\Live Employee\1997\E SAHILJADHAV(12345) ---
+2026-01-18 23:53:45,643 | INFO | Navigating to: Group or Department_structured > HR > Live Employee > 1997 > E SAHILJADHAV(12345)
+2026-01-18 23:53:45,643 | INFO | Resetting navigation via 'My Records' sidebar...
+2026-01-18 23:53:51,805 | INFO | Clicking folder: Group or Department_structured
+2026-01-18 23:53:55,393 | INFO | Clicking folder: HR
+2026-01-18 23:53:58,985 | INFO | Clicking folder: Live Employee
+2026-01-18 23:54:02,621 | INFO | Clicking folder: 1997
+2026-01-18 23:54:06,181 | INFO | Clicking folder: E SAHILJADHAV(12345)
+2026-01-18 23:54:14,742 | INFO | Checking file: MAVROS (1).pdf
+2026-01-18 23:54:16,599 | INFO | Saving: MAVROS (1).pdf
+2026-01-18 23:54:16,617 | INFO | SUCCESS indexed: MAVROS (1).pdf.
+2026-01-18 23:54:18,631 | INFO | --- Processing Folder: HR\Live Employee\1997\E TAMILSELVEN (13356) ---
+2026-01-18 23:54:18,632 | INFO | Navigating to: Group or Department_structured > HR > Live Employee > 1997 > E TAMILSELVEN (13356)
+2026-01-18 23:54:18,632 | INFO | Resetting navigation via 'My Records' sidebar...
+2026-01-18 23:54:24,794 | ERROR | Error: Folder not found: Group or Department_structured
+Traceback (most recent call last):
+  File "C:\Users\Anuj\ViewMyRecords\migration-prototype\automated_indexer.py", line 214, in automate_indexing
+    if not navigate_to_path(page, path_to_navigate):
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Anuj\ViewMyRecords\migration-prototype\automated_indexer.py", line 153, in navigate_to_path
+    click_folder(page_obj, folder_name)
+  File "C:\Users\Anuj\ViewMyRecords\migration-prototype\automated_indexer.py", line 108, in click_folder
+    raise Exception(f"Folder not found: {folder_name}")
+Exception: Folder not found: Group or Department_structured
